@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lezzetli Sipariş</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Lezzetli Sipariş</div>
+  <nav>
+    <a href="index.html">Ana Sayfa</a>
+    <a href="products.html">Ürünler</a>
+    <a href="#siparis">Sipariş Ver</a>
+  </nav>
+</header>
+
+<section class="slider">
+  <img src="images/slider1.jpg" alt="Slider 1" class="active">
+  <img src="images/slider2.jpg" alt="Slider 2">
+</section>
+
+<section class="urunler">
+  <div class="urun-card">
+    <img src="images/urun1.jpg" alt="Ürün 1">
+    <h3>Köfte Ekmek</h3>
+    <p>Lezzetli köfte ekmeklerimiz</p>
+  </div>
+  <div class="urun-card">
+    <img src="images/urun2.jpg" alt="Ürün 2">
+    <h3>Islak Hamburger</h3>
+    <p>Özel soslu ıslak hamburgerlerimiz</p>
+  </div>
+</section>
+
+<section class="siparis" id="siparis">
+  <h2>Sipariş Ver</h2>
+  <form id="orderForm">
+    <input name="name" placeholder="İsim" required>
+    <input name="phone" placeholder="Telefon" required>
+    <textarea name="note" placeholder="Sipariş notu"></textarea>
+    <button type="submit">Siparişi Gönder</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2025 Lezzetli Sipariş</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
